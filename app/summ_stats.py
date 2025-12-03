@@ -1,0 +1,1 @@
+BRIEF="""Methods to compute summary statistics"""

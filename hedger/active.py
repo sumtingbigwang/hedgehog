@@ -1,0 +1,1 @@
+def activeHedge(Ticker, Delta): 
